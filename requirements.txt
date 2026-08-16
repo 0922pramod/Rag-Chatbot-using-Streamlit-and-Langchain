@@ -1,0 +1,22 @@
+langchain-community
+langchain-classic
+langchain-text-splitters
+#knowledge base into small chunks
+langchain-huggingface 
+#to load chunks into embedding model
+chromadb
+#vector database
+langchain-chroma
+#connect the langchain to vectordb
+langchain-groq
+#llm model
+sentence-transformers
+unstructured
+unstructured[pdf]
+nltk
+python-dotenv
+langchain
+langchain-core
+streamlit
+transformers
+sentence-transformers
